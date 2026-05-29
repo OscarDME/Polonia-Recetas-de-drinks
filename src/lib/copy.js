@@ -1,211 +1,211 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// COPY.JS — Fuente única de TODO el texto visible de la landing.
-// Doc §7: cero texto hardcodeado en componentes. Si está en pantalla, está aquí.
+// COPY.JS — Źródło CAŁEGO widocznego tekstu dla landing page'a.
+// Doc §7: Żadnego zahardkodowanego tekstu w komponentach. Jeśli jest na ekranie, jest tutaj.
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const copy = {
-  // ── SEO / METADATA (Layout.astro lo lee) ──────────────────────────────────
+  // ── SEO / METADATA (Czytane przez Layout.astro) ──────────────────────────────────
   metadata: {
-    lang: 'pt-BR',
-    title: '150 receitas de drinks gourmet',
+    lang: 'pl',
+    title: '150 przepisów na obłędne drinki w domu',
     description:
-      'Receitas de drinks prontas para vender — ingredientes simples, produção rápida e margem de lucro alta. Comece a faturar até R$3.000/mês com bônus exclusivos.',
+      'Przepisy na imprezowe drinki — proste składniki, błyskawiczne przygotowanie. Zaskocz znajomych, zaoszczędź na drogich barach i zostań gwiazdą wieczoru. Zawiera ekskluzywne bonusy.',
     canonical: 'https://150receitascopao.netlify.app',
     ogImage: '/og-cover.jpg',
     ogType: 'website',
-    siteName: 'MUNDO DOS DRINKS',
+    siteName: 'ŚWIAT DRINKÓW',
   },
 
-  // ── 1. TIMER STICKY ARRIBA ────────────────────────────────────────────────
+  // ── 1. TIMER STICKY NAGŁÓWEK ────────────────────────────────────────────────
   timerBar: {
     icon: '⏰',
-    label: 'Promoção encerra em:',
+    label: 'Oferta wygasa za:',
     initialMinutes: 9,
     initialSeconds: 57,
   },
 
   // ── 2. HERO ───────────────────────────────────────────────────────────────
   hero: {
-    tag: '🍋 Oferta Exclusiva',
-    titleHighlight: '150 Receitas de copão Gourmet',
-    titleConnector: 'para Vender',
-    titleHighlightGreen: 'R$3.000',
-    titleEnd: 'Começando do Zero',
-    deliveryLabel: 'Você recebe imediatamente no',
+    tag: '🍋 Ekskluzywna Oferta',
+    titleHighlight: '150 Przepisów na Wyborne Drinki',
+    titleConnector: 'dla Twojej',
+    titleHighlightGreen: 'Przyjemności',
+    titleEnd: 'Nawet jeśli dopiero zaczynasz',
+    deliveryLabel: 'Otrzymujesz natychmiastowy dostęp przez',
     deliveryChannels: [
       { label: 'WhatsApp', kind: 'whatsapp' },
-      { label: 'Email', kind: 'email' },
+      { label: 'E-mail', kind: 'email' },
     ],
-    videoAlt: 'Apresentação do kit 150 receitas de drinks gourmet',
-    ctaLabel: '✅ QUERO GARANTIR MINHAS RECEITAS AGORA',
-    ctaSub: '🔒 Compra 100% segura • Acesso imediato',
+    videoAlt: 'Prezentacja zestawu 150 przepisów na domowe drinki',
+    ctaLabel: '✅ ODBIERAM MOJE PRZEPISY TERAZ',
+    ctaSub: '🔒 100% bezpieczny zakup • Natychmiastowy dostęp',
   },
 
-  // ── 3. BENEFÍCIOS ─────────────────────────────────────────────────────────
+  // ── 3. KORZYŚCI ─────────────────────────────────────────────────────────
   benefits: {
     intro:
-      'Receitas de drinks prontas para vender — ingredientes simples, produção rápida,',
-    introStrong: 'alto valor percebido e margem de lucro que vai te surpreender!',
+      'Przepisy stworzone dla maksymalnej frajdy — proste składniki, błyskawiczne przygotowanie,',
+    introStrong: 'niesamowity smak i wygląd, którym rzucisz na kolana każdego gościa!',
     items: [
-      'Qualquer pessoa consegue fazer',
-      'Sem cozinha profissional ou equipamentos caros',
-      'Receitas prontas, testadas e com custo baixo',
-      'Perfeito para vender no WhatsApp, rua ou delivery',
+      'Przygotowywać każdego drinka bez żadnego barmańskiego doświadczenia',
+      'Tworzyć magię w szklance bez profesjonalnego sprzętu i drogiej kuchni',
+      'Delektować się sprawdzonymi przepisami z łatwodostępnych składników',
+      'Zostać gwiazdą każdej domówki, grilla na działce czy spotkania z ekipą',
     ],
-    ctaLabel: '🍹 QUERO GARANTIR MINHAS RECEITAS AGORA',
+    ctaLabel: '🍹 ODBIERAM MOJE PRZEPISY TERAZ',
   },
 
-  // ── 4. CARRUSEL DE RECETAS ────────────────────────────────────────────────
+  // ── 4. KARUZELA Z PRZEPISAMI ────────────────────────────────────────────────
   carousel: {
-    title: '🍹 Algumas das receitas que você irá',
-    titleHighlight: 'aprender e lucrar!',
+    title: '🍹 Zobacz zaledwie ułamek drinków, którymi',
+    titleHighlight: 'będziesz się delektować ze znajomymi!',
     slides: [
-      { caption: 'Copão Beijo Doce', alt: 'Drink Copão Beijo Doce' },
+      { caption: 'Słodki Pocałunek', alt: 'Drink Słodki Pocałunek' },
       {
-        caption: 'Espanhola de Vinho c/ Maracujá',
-        alt: 'Drink Espanhola de Vinho com Maracujá',
+        caption: 'Hiszpańskie Wino z Marakują',
+        alt: 'Drink Hiszpańskie Wino z Marakują',
       },
-      { caption: 'MaracuBeats Cremosa', alt: 'Drink MaracuBeats Cremosa' },
-      { caption: 'Batida de Bala Halls', alt: 'Drink Batida de Bala Halls' },
-      { caption: 'Drink do Verão', alt: 'Drink do Verão' },
+      { caption: 'Kremowe MarakuBeats', alt: 'Drink Kremowe MarakuBeats' },
+      { caption: 'Drink z cukierkami Halls', alt: 'Drink z cukierkami Halls' },
+      { caption: 'Letnia Bryza', alt: 'Drink Letnia Bryza' },
       {
-        caption: 'Caipirinha de Maracujá c/ Café',
-        alt: 'Drink Caipirinha de Maracujá com Café',
+        caption: 'Caipirinha z Marakują i Kawą',
+        alt: 'Drink Caipirinha z Marakują i Kawą',
       },
     ],
-    prevLabel: 'Slide anterior',
-    nextLabel: 'Próximo slide',
-    dotLabel: 'Ir para o slide',
+    prevLabel: 'Poprzedni slajd',
+    nextLabel: 'Następny slajd',
+    dotLabel: 'Do slajdu',
   },
 
-  // ── 5. BÔNUS ──────────────────────────────────────────────────────────────
+  // ── 5. BONUSY ──────────────────────────────────────────────────────────────
   bonuses: {
-    title: '🎁 E ainda tem',
-    titleHighlight: 'BÔNUS!',
+    title: '🎁 I oczywiście, mamy dla Ciebie',
+    titleHighlight: 'BONUSY!',
     items: [
       {
-        tag: 'Bônus 1',
-        title: '50 Receitas Alcoólicas de Batidas na Garrafa',
-        description: 'Receitas prontas para vender, sem os bônus exclusivos.',
-        alt: '50 Receitas Alcoólicas de Batidas na Garrafa',
+        tag: 'Bonus 1',
+        title: '50 Przepisów na alkoholowe shoty i poncze',
+        description: 'Idealne imprezowe trunki, które przygotujesz w mgnieniu oka i podzielisz się z całą ekipą.',
+        alt: '50 Przepisów na alkoholowe shoty i poncze',
       },
       {
-        tag: 'Bônus 2',
-        title: 'Tabela de Precificação — Quanto Cobrar em Cada Receita',
+        tag: 'Bonus 2',
+        title: 'Sprytna lista zakupów — jak nie przepłacać',
         description:
-          'Saiba exatamente quanto cobrar para lucrar de verdade em cada drink que vender.',
-        alt: 'Tabela de Precificação dos drinks',
+          'Dowiedz się, jakie dokładnie składniki kupić, by robić topowe drinki bez zostawiania majątku w drogich barach.',
+        alt: 'Lista zakupów i kalkulator',
       },
       {
-        tag: 'Bônus 3',
-        title: '✅ Roteiro Pronto: Como Anunciar no WhatsApp e Fechar Vendas',
-        description: 'Scripts prontos para você copiar, colar e já começar a vender.',
-        alt: 'Roteiro de vendas pelo WhatsApp',
+        tag: 'Bonus 3',
+        title: '✅ Poradnik: Jak zorganizować idealny wieczór z drinkami',
+        description: 'Gotowe pomysły krok po kroku, jak stworzyć niezapomniany klimat i zszokować swoich gości.',
+        alt: 'Przewodnik po idealnej domówce',
       },
       {
-        tag: 'Bônus 4',
-        title: 'Videoaula: Como Embalar e Apresentar para Vender Mais',
+        tag: 'Bonus 4',
+        title: 'Lekcja wideo: Jak dekorować i podawać jak profesjonalista',
         description:
-          'Aprenda a deixar seus produtos irresistíveis e cobrar mais caro por isso.',
-        alt: 'Videoaula sobre embalagem e apresentação',
+          'Poznaj sekrety pięknej prezentacji, która w kilka sekund zmienia zwykły napój w 5-gwiazdkowe arcydzieło.',
+        alt: 'Lekcja wideo z dekoracji drinków',
       },
     ],
   },
 
-  // ── 6. PREÇO ──────────────────────────────────────────────────────────────
+  // ── 6. CENNIK ──────────────────────────────────────────────────────────────
   pricing: {
     sectionId: 'precos',
-    title: 'Escolha como quer começar hoje:',
+    title: 'Wybierz, jak chcesz dzisiaj zacząć:',
     complete: {
-      badge: '⭐ Mais Vendido',
-      title: 'Kit Completo +150 Receitas de Drinks',
-      descriptionLead: '+150 receitas de drinks na garrafa prontas para vender + todos os',
-      descriptionStrong: 'bônus exclusivos',
-      descriptionTail: 'para você faturar até R$3.000/mês.',
-      mockupAlt: 'Mockup do Kit 150 Receitas de Copão Gourmet',
-      includesLabel: '🎁 Inclui todos os bônus:',
+      badge: '⭐ Najczęściej wybierany',
+      title: 'Pełen Pakiet: 150+ Przepisów na Drinki',
+      descriptionLead: '150+ przepisów na niesamowite domowe drinki + wszystkie',
+      descriptionStrong: 'ekskluzywne bonusy,',
+      descriptionTail: 'abyś został najlepszym barmanem na każdej imprezie.',
+      mockupAlt: 'Mockup Pełnego Pakietu ze 150 Przepisami',
+      includesLabel: '🎁 Zawiera wszystkie bonusy:',
       items: [
-        '+150 receitas de drinks gourmet',
-        'Lista de fornecedores baratos para garrefinhas',
-        'Tabela de precificação — todos os drinks',
-        'Roteiro de vendas pelo WhatsApp',
-        'Videoaula: como embalar e vender mais',
+        '150+ przepisów na drinki premium',
+        'Lista tanich zamienników dla drogich alkoholi',
+        'Poradnik sprytnego kupowania składników',
+        'Przewodnik po idealnej domówce',
+        'Lekcja wideo z profesjonalnej dekoracji',
       ],
-      strikePrice: 'De R$59,90',
-      price: 'R$24,90',
-      priceNote: 'acesso imediato',
-      ctaLabel: '🛒 QUERO O KIT COMPLETO',
-      footer: '✅ Acesso imediato · E-mail + WhatsApp · Garantia de 7 dias',
+      strikePrice: 'Zamiast 119 zł',
+      price: '30 zł',
+      priceNote: 'natychmiastowy dostęp',
+      ctaLabel: '🛒 ZAMAWIAM PEŁEN PAKIET',
+      footer: '✅ Natychmiastowy dostęp · E-mail + WhatsApp · 14 dni gwarancji',
     },
   },
 
-  // ── 7. GARANTIA ───────────────────────────────────────────────────────────
+  // ── 7. GWARANCJA ───────────────────────────────────────────────────────────
   guarantee: {
     icon: '🛡️',
-    title: 'Garantia de 7 dias',
+    title: '14 dni pełnej gwarancji',
     description:
-      'Se por qualquer motivo você não gostar, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia.',
+      'Jeśli z jakiegokolwiek powodu nie będziesz zachwycony, zwrócimy Ci kasę co do grosza. Bez zadawania pytań, bez niepotrzebnych nerwów.',
   },
 
-  // ── 8. FAQ ────────────────────────────────────────────────────────────────
+  // ── 8. FAQ (Często zadawane pytania) ────────────────────────────────────────────────
   faq: {
-    title: 'Dúvidas',
-    titleHighlight: 'frequentes:',
+    title: 'Często zadawane',
+    titleHighlight: 'pytania:',
     items: [
       {
-        q: 'Preciso saber cozinhar para comprar?',
-        a: 'Não! As receitas são simples e qualquer pessoa consegue fazer, mesmo sem experiência na cozinha.',
+        q: 'Czy muszę mieć doświadczenie, żeby je zrobić?',
+        a: 'Zdecydowanie nie! Przepisy są wytłumaczone tak prosto, że poradzi sobie z nimi każdy, nawet jeśli nigdy wcześniej nie mieszał drinków.',
       },
       {
-        q: 'Preciso de equipamentos caros ou cozinha profissional?',
-        a: 'Não precisa. Tudo pode ser feito em casa com utensílios simples que você provavelmente já tem.',
+        q: 'Czy potrzebuję drogich szejkerów i profesjonalnego sprzętu?',
+        a: 'Nie ma takiej potrzeby. Wszystko przygotujesz w domu za pomocą zwykłych przyborów, które już masz w swojej kuchni.',
       },
       {
-        q: 'Onde vou vender os drinks?',
-        a: 'Você pode vender no WhatsApp, nas redes sociais, em festas, por delivery ou até na rua. O bônus 3 te ensina exatamente como fazer isso.',
+        q: 'Na jakie okazje pasują te drinki?',
+        a: 'Na każdą! Od relaksu po ciężkim dniu pracy, przez romantyczną kolację, aż po grubą domówkę czy grilla ze znajomymi.',
       },
       {
-        q: 'Quanto posso cobrar por cada garrafa?',
-        a: 'Com a tabela de precificação incluída, você vai saber exatamente quanto cobrar para ter uma margem de lucro alta em cada venda.',
+        q: 'Czy składniki są drogie?',
+        a: 'Nie. Z naszą sprytną listą zakupów nauczysz się, jak uzyskać smak premium, kupując łatwodostępne produkty w zwykłym supermarkecie.',
       },
       {
-        q: 'Como recebo após a compra?',
-        a: 'O acesso é imediato! Você recebe no e-mail e no WhatsApp assim que o pagamento for confirmado.',
+        q: 'Jak dostanę dostęp po zakupie?',
+        a: 'Dostęp jest natychmiastowy! Gdy tylko płatność przejdzie, otrzymasz wszystko bezpośrednio na maila i WhatsAppa.',
       },
       {
-        q: 'Tenho garantia se não gostar?',
-        a: 'Sim! Você tem 7 dias de garantia total. Se não gostar por qualquer motivo, devolvemos 100% do valor pago.',
+        q: 'Czy mam gwarancję, jeśli mi się nie spodoba?',
+        a: 'Pewnie! Masz okrągłe 14 dni pełnej gwarancji. Jeśli nie będziesz w 100% zadowolony, oddajemy całą kwotę.',
       },
     ],
   },
 
-  // ── 9. URGÊNCIA ──────────────────────────────────────────────────────────
+  // ── 9. PILNOŚĆ ──────────────────────────────────────────────────────────
   urgency: {
-    text: '⏰ Não fique esperando — cada dia sem vender é dinheiro perdido!',
+    text: '⏰ Nie odkładaj tego na później — weekend się zbliża, a wraz z nim kolejna nudna sobota. Zmień to już teraz!',
   },
 
-  // ── 10. CTA FINAL ─────────────────────────────────────────────────────────
+  // ── 10. FINALNY CTA ─────────────────────────────────────────────────────────
   finalCta: {
-    ctaLabel: '🍹 QUERO ACESSO ÀS 150 RECEITAS AGORA',
-    subText: '🔒 Acesso imediato • Garantia de 7 dias • Pagamento seguro',
+    ctaLabel: '🍹 CHCĘ DOSTĘP DO 150 PRZEPISÓW JUŻ TERAZ',
+    subText: '🔒 Natychmiastowy dostęp • 14 dni gwarancji • Bezpieczna płatność',
   },
 
-  // ── 11. SEGURIDAD (badges) ────────────────────────────────────────────────
+  // ── 11. BEZPIECZEŃSTWO (odznaki) ────────────────────────────────────────────────
   security: {
     items: [
-      { icon: '🔒', label: 'SSL Seguro' },
-      { icon: '💳', label: 'Pagamento Protegido' },
-      { icon: '📲', label: 'Acesso Imediato' },
+      { icon: '🔒', label: 'Ochrona SSL' },
+      { icon: '💳', label: 'Bezpieczna płatność' },
+      { icon: '📲', label: 'Natychmiastowy dostęp' },
     ],
   },
 
-  // ── 12. FOOTER ────────────────────────────────────────────────────────────
+  // ── 12. STOPKA ────────────────────────────────────────────────────────────
   footer: {
-    text: '© 2026 · MUNDO DOS DRINKS · Todos os direitos reservados',
+    text: '© 2026 · ŚWIAT DRINKÓW · Wszelkie prawa zastrzeżone',
   },
 
-  // ── A11Y / texto auxiliar (no visible "directamente" pero usado en aria) ──
+  // ── A11Y / tekst pomocniczy ──
   a11y: {
-    skipToContent: 'Ir para o conteúdo principal',
+    skipToContent: 'Przejdź do głównej treści',
   },
 };
