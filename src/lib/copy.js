@@ -7,7 +7,7 @@ export const copy = {
   // ── SEO / METADATA (Czytane przez Layout.astro) ──────────────────────────────────
   metadata: {
     lang: 'pl',
-    title: '150 przepisów na obłędne drinki w domu',
+    title: '500 przepisów na obłędne drinki w domu',
     description:
       'Przepisy na imprezowe drinki — proste składniki, błyskawiczne przygotowanie. Zaskocz znajomych, zaoszczędź na drogich barach i zostań gwiazdą wieczoru. Zawiera ekskluzywne bonusy.',
     canonical: 'https://150receitascopao.netlify.app',
@@ -27,7 +27,7 @@ export const copy = {
   // ── 2. HERO ───────────────────────────────────────────────────────────────
   hero: {
     tag: '🍋 Ekskluzywna Oferta',
-    titleHighlight: '150 Przepisów na Wyborne Drinki',
+    titleHighlight: '500 Przepisów na Wyborne Drinki',
     titleConnector: 'dla Twojej',
     titleHighlightGreen: 'Przyjemności',
     titleEnd: 'Nawet jeśli dopiero zaczynasz',
@@ -36,7 +36,7 @@ export const copy = {
       { label: 'WhatsApp', kind: 'whatsapp' },
       { label: 'E-mail', kind: 'email' },
     ],
-    videoAlt: 'Prezentacja zestawu 150 przepisów na domowe drinki',
+    videoAlt: 'Prezentacja zestawu 500 przepisów na domowe drinki',
     ctaLabel: '✅ ODBIERAM MOJE PRZEPISY TERAZ',
     ctaSub: '🔒 100% bezpieczny zakup • Natychmiastowy dostęp',
   },
@@ -118,14 +118,14 @@ export const copy = {
     title: 'Wybierz, jak chcesz dzisiaj zacząć:',
     complete: {
       badge: '⭐ Najczęściej wybierany',
-      title: 'Pełen Pakiet: 150+ Przepisów na Drinki',
-      descriptionLead: '150+ przepisów na niesamowite domowe drinki + wszystkie',
+      title: 'Pełen Pakiet: 500+ Przepisów na Drinki',
+      descriptionLead: '500+ przepisów na niesamowite domowe drinki + wszystkie',
       descriptionStrong: 'ekskluzywne bonusy,',
       descriptionTail: 'abyś został najlepszym barmanem na każdej imprezie.',
-      mockupAlt: 'Mockup Pełnego Pakietu ze 150 Przepisami',
+      mockupAlt: 'Mockup Pełnego Pakietu ze 500 Przepisami',
       includesLabel: '🎁 Zawiera wszystkie bonusy:',
       items: [
-        '150+ przepisów na drinki premium',
+        '500+ przepisów na drinki premium',
         'Lista tanich zamienników dla drogich alkoholi',
         'Poradnik sprytnego kupowania składników',
         'Przewodnik po idealnej domówce',
@@ -186,7 +186,7 @@ export const copy = {
 
   // ── 10. FINALNY CTA ─────────────────────────────────────────────────────────
   finalCta: {
-    ctaLabel: '🍹 CHCĘ DOSTĘP DO 150 PRZEPISÓW JUŻ TERAZ',
+    ctaLabel: '🍹 CHCĘ DOSTĘP DO 500 PRZEPISÓW JUŻ TERAZ',
     subText: '🔒 Natychmiastowy dostęp • 14 dni gwarancji • Bezpieczna płatność',
   },
 
